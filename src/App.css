@@ -1,0 +1,57 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #f4f5f7;
+  color: #1f2430;
+}
+.app { max-width: 1100px; margin: 0 auto; padding: 24px; }
+header h1 { margin-bottom: 4px; font-size: 1.5rem; }
+.subtitle { color: #666; margin-top: 0; }
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  margin-top: 20px;
+  align-items: start;
+}
+@media (max-width: 800px) {
+  main { grid-template-columns: 1fr; }
+}
+
+.calendar-section {
+  background: white;
+  border: 1px solid #e0e2e7;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.sidebar > div {
+  background: white;
+  border: 1px solid #e0e2e7;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.post-summary ul { list-style: none; padding: 0; margin: 8px 0 0; font-size: 0.9rem; }
+.post-summary li { padding: 3px 0; }
+.summary-empty { color: #888; font-size: 0.9rem; }
+
+.post-form-panel input, .post-form-panel select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.post-form-actions { display: flex; gap: 8px; }
+.post-form-actions button {
+  background: #4b5eea; color: white; border: none; border-radius: 6px;
+  padding: 8px 12px; cursor: pointer;
+}
+.post-form-actions button.danger { background: #e15353; }
+
+.fc { font-size: 0.9rem; }
+.fc-event { cursor: pointer; }
